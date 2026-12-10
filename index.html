@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Yue Ming's UX design portfolio featuring selected projects and design work.">
+
+    <title>Yue Ming | UX Designer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main">
+        Skip to Main Content
+    </a>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li>
+                    <a href="index.html" aria-current="page">Home</a>
+                </li>
+                <li>
+                    <a href="aboutme.html">About Me</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="hero" aria-labelledby="hero-title">
+
+            <!-- Navigation Cards -->
+            <div class="navigation-grid">
+
+                <!-- Starto -->
+                <article class="navigation-card card-starto"
+                         data-preview="starto">
+
+                    <a href="case1.html" class="navigation-card-link">
+                        <span class="card-title">STARTO</span>
+                    </a>
+
+                    <button class="preview-trigger"
+                            type="button"
+                            aria-controls="floating-preview"
+                            aria-expanded="false"
+                            aria-label="Preview Starto">
+                        Preview
+                    </button>
+                </article>
+
+                <!-- About Me -->
+                <article class="navigation-card card-about"
+                         data-preview="about">
+
+                    <a href="aboutme.html" class="navigation-card-link">
+                        <span class="card-title">ABOUT ME</span>
+                    </a>
+
+                    <button class="preview-trigger"
+                            type="button"
+                            aria-controls="floating-preview"
+                            aria-expanded="false"
+                            aria-label="Preview About Me">
+                        Preview
+                    </button>
+                </article>
+
+                <!-- Blackboard -->
+                <article class="navigation-card card-blackboard"
+                         data-preview="blackboard">
+
+                    <a href="case2.html" class="navigation-card-link">
+                        <span class="card-title">BLACKBOARD</span>
+                    </a>
+
+                    <button class="preview-trigger"
+                            type="button"
+                            aria-controls="floating-preview"
+                            aria-expanded="false"
+                            aria-label="Preview Blackboard">
+                        Preview
+                    </button>
+                </article>
+
+            </div>
+
+            <!-- Tagline -->
+            <p class="hero-tagline">
+                “Bridging human insight and creativity through design.”
+            </p>
+
+            <!-- Name -->
+            <h1 id="hero-title" class="hero-name">
+                <span>YUE</span>
+                <span>MING</span>
+            </h1>
+
+            <!-- Floating Preview -->
+            <div id="floating-preview"
+                 class="floating-preview"
+                 hidden>
+
+                <div class="preview-content">
+                    <img id="preview-image"
+                         class="preview-image"
+                         alt=""
+                         hidden>
+
+                    <h2 id="preview-title"></h2>
+
+                    <p id="preview-description"></p>
+                </div>
+
+                <button id="preview-close"
+                        class="preview-close"
+                        type="button">
+                    Close
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>Designed and developed by Yue Ming.</p>
+
+        <div class="footer-links">
+            <a href="mailto:YOUR_EMAIL@example.com">Email</a>
+            <a href="#main">Back to Top</a>
+        </div>
+
+        <p>
+            &copy; <span id="year">2026</span> Yue Ming
+        </p>
+
+    </footer>
+
+</body>
+</html>
